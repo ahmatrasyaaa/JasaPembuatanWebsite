@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Catalog - Rushflow</title>
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<nav class="navbar">
+  <h1>RushFlow</h1> <div class="menu-toggle" id="mobile-menu"> <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </div>
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="catalog.html">Services</a>
+    <a href="ai-estimasi.html">AI Estimasi</a>
+    <a href="cart.html">Cart</a>
+    <a href="progress.html">Progress Tracking</a>
+    <a href="review.html">Ulasan</a>
+    <a href="login.html">Logout</a>
+  </div>
+</nav>
+
+<div class="container">
+    <input type="text" id="searchInput" placeholder="Cari paket website..."
+style="width:100%;padding:12px;margin-bottom:20px;">
+
+    <h2 class="section-title">Website Packages</h2>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px">
+
+        <!-- SILVER -->
+        <div class="card">
+            <img src="img/cp.png" style="width:100%;height:180px;object-fit:cover">
+            <div style="padding:25px">
+                <h3>Silver Package</h3>
+                <p style="margin:10px 0;color:#666">
+                    Simple company profile website
+                </p>
+                <h3>Rp 800.000</h3><br>
+                <a href="cart.html" class="btn">Add to Cart</a>
+            </div>
+        </div>
+
+        <!-- GOLD -->
+        <div class="card">
+            <img src="img/adminpanel.png" style="width:100%;height:180px;object-fit:cover">
+            <div style="padding:25px">
+                <h3>Gold Package</h3>
+                <p style="margin:10px 0;color:#666">
+                    Business website with admin panel
+                </p>
+                <h3>Rp 1.500.000</h3><br>
+                <a href="cart.html" class="btn">Add to Cart</a>
+            </div>
+        </div>
+
+        <!-- DIAMOND -->
+        <div class="card">
+            <img src="img/ecommerce.jpg" style="width:100%;height:180px;object-fit:cover">
+            <div style="padding:25px">
+                <h3>Diamond Package</h3>
+                <p style="margin:10px 0;color:#666">
+                    Full custom website + e-commerce
+                </p>
+                <h3>Rp 3.500.000</h3><br>
+                <a href="cart.html" class="btn">Add to Cart</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+const searchInput = document.getElementById("searchInput");
+const items = document.querySelectorAll(".catalog-item");
+
+searchInput.addEventListener("keyup", function() {
+    let keyword = searchInput.value.toLowerCase();
+
+    items.forEach(item => {
+        let text = item.innerText.toLowerCase();
+        item.style.display = text.includes(keyword) ? "block" : "none";
+    });
+});
+
+    const menu = document.querySelector('#mobile-menu');
+  const menuLinks = document.querySelector('.nav-links');
+
+  menu.addEventListener('click', function() {
+    menu.classList.toggle('is-active');
+    menuLinks.classList.toggle('active');
+  });
+</script>
+
+
+</body>
+</html>

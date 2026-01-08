@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* NAVBAR */
+.navbar {
+  background: #020617;
+  padding: 20px 60px; /* Bakal kegedean di mobile */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h1 { color: #38bdf8; }
+.navbar a { margin-left: 20px; }
+
+/* CONTAINER */
+.container { padding: 60px; } /* Bakal kegedean di mobile */
+
+.card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #2563eb;
+  padding: 12px 25px;
+  border-radius: 8px;
+  margin-top: 15px;
+  text-align: center; /* Tambahan biar teks tombol di tengah */
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* --- RESPONSIVE BREAKPOINT (MOBILE) --- */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px; /* Kurangi padding samping */
+    flex-direction: column; /* Menu pindah ke bawah logo */
+    gap: 15px;
+  }
+
+  .navbar .nav-links {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .navbar a {
+    margin: 0 10px; /* Ratakan jarak menu */
+    font-size: 14px;
+  }
+
+  .container {
+    padding: 20px; /* Kurangi padding agar konten tidak sempit */
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .btn {
+    width: 100%; /* Tombol jadi full width di mobile biar gampang diklik */
+  }
+}
+
+/* Styling awal (Desktop) */
+.menu-toggle {
+  display: none; /* Sembunyi di desktop */
+  cursor: pointer;
+}
+
+.bar {
+  display: block;
+  width: 25px;
+  height: 3px;
+  margin: 5px auto;
+  transition: all 0.3s ease-in-out;
+  background: #38bdf8;
+}
+
+/* RESPONSIVE (Mobile) */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+    display: flex;             /* Tetap gunakan flex */
+    flex-direction: row;      /* PAKSA tetap sejajar horizontal */
+    justify-content: space-between; /* Dorong logo ke kiri, burger ke kanan */
+    align-items: center;      /* Biar rata tengah secara vertikal */
+    position: relative;
+  }
+
+  /* Hilangkan margin-left pada navbar a agar tidak mengganggu layout */
+  .navbar a {
+    margin-left: 0;
+  }
+
+  .menu-toggle {
+    display: block;
+    cursor: pointer;
+    /* Hilangkan margin auto yang mungkin bikin dia ke tengah */
+    margin: 0; 
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 70px; /* Jarak dari atas (sesuaikan tinggi navbar) */
+    left: 0;
+    width: 100%;
+    background: #020617;
+    transition: 0.3s all ease;
+    
+    /* Sembunyikan saat tidak aktif */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+  }
+
+  .nav-links.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-links a {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #1e293b;
+  }
+
+
+
+  /* Animasi Burger jadi 'X' saat diklik */
+  .menu-toggle.is-active .bar:nth-child(2) { opacity: 0; }
+  .menu-toggle.is-active .bar:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+  .menu-toggle.is-active .bar:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+}

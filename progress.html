@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Catalog - Rushflow</title>
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<nav class="navbar">
+  <h1>RushFlow</h1> <div class="menu-toggle" id="mobile-menu"> <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </div>
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="catalog.html">Services</a>
+    <a href="ai-estimasi.html">AI Estimasi</a>
+    <a href="cart.html">Cart</a>
+    <a href="progress.html">Progress Tracking</a>
+    <a href="review.html">Ulasan</a>
+    <a href="login.html">Logout</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h2>Status Proyek</h2>
+
+  <div class="card">
+    <p>Status: Dalam Pengerjaan</p>
+    <p>Progress: 65%</p>
+    <progress value="65" max="100"></progress>
+  </div>
+</div>
+
+<script>
+    const menu = document.querySelector('#mobile-menu');
+  const menuLinks = document.querySelector('.nav-links');
+
+  menu.addEventListener('click', function() {
+    menu.classList.toggle('is-active');
+    menuLinks.classList.toggle('active');
+  });
+</script>

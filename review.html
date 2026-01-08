@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ulasan Proyek | RUSHFLOW</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+<nav class="navbar">
+  <h1>RushFlow</h1> <div class="menu-toggle" id="mobile-menu"> <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </div>
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="catalog.html">Services</a>
+    <a href="ai-estimasi.html">AI Estimasi</a>
+    <a href="cart.html">Cart</a>
+    <a href="progress.html">Progress Tracking</a>
+    <a href="review.html">Ulasan</a>
+    <a href="login.html">Logout</a>
+  </div>
+</nav>
+
+  <!-- CONTENT -->
+  <div class="container">
+    <h2>Ulasan Proyek</h2>
+    <p>Terima kasih, proyek website Anda telah selesai. Silakan berikan ulasan untuk meningkatkan kualitas layanan kami.</p>
+
+    <!-- INFO PROYEK -->
+    <div class="card">
+      <h3>Detail Proyek</h3>
+      <p><strong>Nama Proyek:</strong> Website Company Profile</p>
+      <p><strong>Paket:</strong> Gold Package</p>
+      <p><strong>Status:</strong> <span style="color:#22c55e;">Completed</span></p>
+    </div>
+
+    <!-- FORM ULASAN -->
+    <div class="card">
+      <h3>Berikan Penilaian</h3>
+
+      <label>Rating</label>
+      <select>
+        <option value="">-- Pilih Rating --</option>
+        <option>⭐ Sangat Puas</option>
+        <option>⭐ Puas</option>
+        <option>⭐ Cukup</option>
+        <option>⭐ Kurang</option>
+      </select>
+
+      <label>Komentar</label>
+      <textarea rows="5" placeholder="Tulis pengalaman Anda menggunakan layanan kami..."
+      style="width:100%;margin-top:10px;border-radius:6px;padding:10px;border:none;"></textarea>
+
+      <a href="#" class="btn">Kirim Ulasan</a>
+    </div>
+
+  </div>
+
+  <script>
+    const menu = document.querySelector('#mobile-menu');
+  const menuLinks = document.querySelector('.nav-links');
+
+  menu.addEventListener('click', function() {
+    menu.classList.toggle('is-active');
+    menuLinks.classList.toggle('active');
+  });
+</script>
+</body>
+</html>

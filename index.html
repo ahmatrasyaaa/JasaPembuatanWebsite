@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>RushFlow</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<nav class="navbar">
+  <h1>RushFlow</h1> <div class="menu-toggle" id="mobile-menu"> <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </div>
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="catalog.html">Services</a>
+    <a href="ai-estimasi.html">AI Estimasi</a>
+    <a href="cart.html">Cart</a>
+    <a href="progress.html">Progress Tracking</a>
+    <a href="review.html">Ulasan</a>
+    <a href="login.html">Logout</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h2>Jasa Pembuatan Website Profesional</h2>
+  <p>Solusi website cepat, modern, dan sesuai kebutuhan bisnis Anda.</p>
+  <a class="btn" href="ai-estimasi.html">Cek Estimasi Harga</a>
+
+  <div class="card">
+    <h3>Kenapa Pilih Kami?</h3>
+    <ul>
+      <li>✔ Estimasi harga berbasis AI</li>
+      <li>✔ Proses transparan</li>
+      <li>✔ Progress tracking real-time</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+    const menu = document.querySelector('#mobile-menu');
+  const menuLinks = document.querySelector('.nav-links');
+
+  menu.addEventListener('click', function() {
+    menu.classList.toggle('is-active');
+    menuLinks.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>

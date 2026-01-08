@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rushflow - Web Services</title>
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<nav class="navbar">
+  <h1>RushFlow</h1> <div class="menu-toggle" id="mobile-menu"> <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </div>
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="catalog.html">Services</a>
+    <a href="ai-estimasi.html">AI Estimasi</a>
+    <a href="cart.html">Cart</a>
+    <a href="progress.html">Progress Tracking</a>
+    <a href="review.html">Ulasan</a>
+    <a href="login.html">Logout</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h2>AI Estimasi Harga Website</h2>
+
+  <div class="card">
+    <label>Jenis Website</label>
+    <select>
+      <option>Company Profile</option>
+      <option>E-Commerce</option>
+      <option>Landing Page</option>
+    </select>
+
+    <label>Jumlah Halaman</label>
+    <input type="number">
+
+    <label>Tingkat Desain</label>
+    <select>
+      <option>Basic</option>
+      <option>Premium</option>
+    </select>
+
+    <label>Deadline</label>
+    <input type="date">
+
+    <a class="btn" href="#">Hitung Estimasi</a>
+  </div>
+
+  <div class="card">
+    <h3>Hasil Estimasi AI</h3>
+    <p>Estimasi Harga: <b>Rp 5.000.000</b></p>
+    <p>Estimasi Waktu: <b>14 Hari</b></p>
+  </div>
+</div>
+
+<script>
+    const menu = document.querySelector('#mobile-menu');
+  const menuLinks = document.querySelector('.nav-links');
+
+  menu.addEventListener('click', function() {
+    menu.classList.toggle('is-active');
+    menuLinks.classList.toggle('active');
+  });
+</script>
+

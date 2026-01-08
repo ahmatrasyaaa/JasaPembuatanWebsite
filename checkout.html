@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>RushFlow - Pembayaran</title>
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<nav class="navbar">
+  <h1>RushFlow</h1> <div class="menu-toggle" id="mobile-menu"> <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </div>
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="catalog.html">Services</a>
+    <a href="ai-estimasi.html">AI Estimasi</a>
+    <a href="cart.html">Cart</a>
+    <a href="progress.html">Progress Tracking</a>
+    <a href="review.html">Ulasan</a>
+    <a href="login.html">Logout</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h2>Pembayaran</h2>
+
+  <div class="card">
+    <p><strong>Layanan:</strong> Website Company Profile</p>
+    <p><strong>Total:</strong> Rp 5.000.000</p>
+
+    <form>
+      <label>Metode Pembayaran</label>
+      <select>
+        <option value="">-- Pilih Metode --</option>
+        <option>Transfer Bank</option>
+        <option>E-Wallet</option>
+      </select>
+
+      <label>Nama Pemilik Rekening / Akun</label>
+      <input type="text" placeholder="Contoh: Robby Maulana">
+
+      <label>Nomor Rekening / Nomor E-Wallet</label>
+      <input type="number" placeholder="Contoh: 081234567890">
+
+      <label>Bank / E-Wallet</label>
+      <input type="text" placeholder="Contoh: BCA / Dana / OVO">
+
+      <label>Bukti Pembayaran</label>
+      <input type="file">
+
+      <a class="btn" href="progress.html">Konfirmasi Pembayaran</a>
+    </form>
+  </div>
+</div>
+
+<script>
+    const menu = document.querySelector('#mobile-menu');
+  const menuLinks = document.querySelector('.nav-links');
+
+  menu.addEventListener('click', function() {
+    menu.classList.toggle('is-active');
+    menuLinks.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>
