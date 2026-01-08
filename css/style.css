@@ -17,7 +17,7 @@ a { text-decoration: none; color: inherit; }
 /* NAVBAR */
 .navbar {
   background: #020617;
-  padding: 20px 60px; /* Bakal kegedean di mobile */
+  padding: 20px 60px; 
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -27,7 +27,7 @@ a { text-decoration: none; color: inherit; }
 .navbar a { margin-left: 20px; }
 
 /* CONTAINER */
-.container { padding: 60px; } /* Bakal kegedean di mobile */
+.container { padding: 60px; } 
 
 .card {
   background: #1e293b;
@@ -42,7 +42,7 @@ a { text-decoration: none; color: inherit; }
   padding: 12px 25px;
   border-radius: 8px;
   margin-top: 15px;
-  text-align: center; /* Tambahan biar teks tombol di tengah */
+  text-align: center; 
 }
 
 input, select {
@@ -57,7 +57,7 @@ input, select {
 
 @media (max-width: 768px) {
   .navbar {
-    padding: 15px 20px; /* Kurangi padding samping */
+    padding: 15px 20px; 
     flex-direction: column; /* Menu pindah ke bawah logo */
     gap: 15px;
   }
@@ -69,12 +69,12 @@ input, select {
   }
 
   .navbar a {
-    margin: 0 10px; /* Ratakan jarak menu */
+    margin: 0 10px; /* Rata jarak menu */
     font-size: 14px;
   }
 
   .container {
-    padding: 20px; /* Kurangi padding agar konten tidak sempit */
+    padding: 20px; /* Kurangi padding */
   }
 
   .card {
@@ -82,13 +82,13 @@ input, select {
   }
 
   .btn {
-    width: 100%; /* Tombol jadi full width di mobile biar gampang diklik */
+    width: 100%; 
   }
 }
 
 /* Styling awal (Desktop) */
 .menu-toggle {
-  display: none; /* Sembunyi di desktop */
+  display: none; 
   cursor: pointer;
 }
 
@@ -105,14 +105,14 @@ input, select {
 @media (max-width: 768px) {
   .navbar {
     padding: 15px 20px;
-    display: flex;             /* Tetap gunakan flex */
-    flex-direction: row;      /* PAKSA tetap sejajar horizontal */
-    justify-content: space-between; /* Dorong logo ke kiri, burger ke kanan */
-    align-items: center;      /* Biar rata tengah secara vertikal */
+    display: flex;            
+    flex-direction: row;      
+    justify-content: space-between; 
+    align-items: center;     
     position: relative;
   }
 
-  /* Hilangkan margin-left pada navbar a agar tidak mengganggu layout */
+
   .navbar a {
     margin-left: 0;
   }
@@ -120,7 +120,7 @@ input, select {
   .menu-toggle {
     display: block;
     cursor: pointer;
-    /* Hilangkan margin auto yang mungkin bikin dia ke tengah */
+   
     margin: 0; 
   }
 
@@ -128,13 +128,12 @@ input, select {
     display: flex;
     flex-direction: column;
     position: absolute;
-    top: 70px; /* Jarak dari atas (sesuaikan tinggi navbar) */
+    top: 70px; 
     left: 0;
     width: 100%;
     background: #020617;
     transition: 0.3s all ease;
     
-    /* Sembunyikan saat tidak aktif */
     opacity: 0;
     visibility: hidden;
     transform: translateY(-20px);
@@ -154,7 +153,7 @@ input, select {
 
 
 
-  /* Animasi Burger jadi 'X' saat diklik */
+
   .menu-toggle.is-active .bar:nth-child(2) { opacity: 0; }
   .menu-toggle.is-active .bar:nth-child(1) { transform: translateY(8px) rotate(45deg); }
   .menu-toggle.is-active .bar:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
